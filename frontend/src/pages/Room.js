@@ -3,7 +3,7 @@ import { useParams, useNavigate } from 'react-router-dom';
 import io from 'socket.io-client';
 import Whiteboard from '../components/Whiteboard';
 
-const socket = io('http://localhost:5000');
+const socket = io('https://connectsphere-backend-xvh5.onrender.com');
 
 function Room() {
   const { roomId } = useParams();
