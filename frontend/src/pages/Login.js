@@ -30,7 +30,7 @@ function Login() {
     <div className="auth-container">
       <div className="auth-card">
         <h3 className="text-center mb-4">Welcome Back</h3>
-        <p className="text-center text-muted mb-4">Login to ConnectSphere</p>
+        <p className="text-center text-light mb-4">Login to ConnectSphere</p>
         {error && <div className="alert alert-danger py-2">{error}</div>}
         <form onSubmit={handleSubmit}>
           <div className="mb-3">
