@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2>API Test</h2>
+  <button onclick="loginUser()">Test Login API</button>
+  <p id="result"></p>
+
+  <script>
+    async function loginUser() {
+      const response = await fetch('http://localhost:5000/api/auth/login', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          email: 'danya@gmail.com',
+          password: 'password123'
+        }),
+      });
+      const data = await response.json();
+      document.getElementById('result').innerText = JSON.stringify(data);
+    }
+  </script>
+</body>
+</html>
